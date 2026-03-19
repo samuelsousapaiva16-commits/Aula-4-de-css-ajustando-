@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* fundo agora com tom de azul marinho bem escuro para parecer um site de musica*/
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /*view height representa 100% da altura fisivel da pagina*/
+    background-color: blue;
+
+}
+/*=================================================
+HEADER
+==================================================*/
+.header{
+    text-aling:center;
+    padding:40px 20px 20px;
+}
+.banner h1{
+    font-size:2.5rem;
+    margin-botoom:10;
+    letter-spacing: 1px;
+}
+.banner p {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+/*navbar*/
+.navbar ul {
+    diplay:flex;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+    margin-top:20px;
+    flex-wrap: wrap;
+    padding: 0;
+
+}
+.navbar a:hover{
+    color: rgb(22, 69, 169);
+}
+
+
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+}
+
+.container .card {
+    position: relative;
+    width: 320px;
+    height: 440px;
+    box-shadow: inset 5px 5px 5px rgba(0, 0, 0, 0.4),
+        inset -5px -5px 15px rgba(255, 255, 255, 0.05),
+        5px 5px 15px rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    margin: 30px;
+}
+
+.container .card .box {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    background: #15171f;
+    border: 1px solid #504d4d;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    transition: 0.5s;
+}
+
+.container .card:hover .box {
+    transform: translateY(-50px);
+    background: linear-gradient(45deg, #8e2de2, #4a00e0);
+    box-shadow: 0 15px 35px rgba(142, 45, 226, 0.4);
+}
+
+.container .card .box .content {
+    padding: 30px;
+    text-align: center;
+}
+
+/* estilização do icone musical*/
+.container .card .box .content .icon {
+    font-size: 4em;
+    color: #8e2de2;
+    margin-bottom: 10px;
+    transition: 0.5s;
+}
+
+/* No hover,o icone fica branco para destacar no gradiente*/
+.container .card:hover .box .content .icon {
+    color: #fff;
+    transform: scale(1.1);
+}
+
+.container .card .box .content h2 {
+    position: absolute;
+    top: -10px;
+    right: 30px;
+    font-size: 8em;
+    color: rgba(255, 255, 255, 0.03);
+    pointer-events: none;
+}
+
+.container .card .box .content h3 {
+    font-size: 1.8em;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.container .card .box .content p {
+    font-size: 0.9em;
+    font-weight: 300;
+    color: #000000;
+    line-height: 1.6;
+    transition: 0.5s;
+}
+
+.container .card:hover .box .content p {
+    color: #eeeeee;
+}
+
+/* Botão de play estilizado */
+.container .card .box .content a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 25px;
+    background: #fff;
+    /* Botão branco */
+    margin-top: 20px;
+    border-radius: 30px;
+    color: #4a00e0;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.container .card:hover .box .content a {
+    background: #00d2ff;
+    /* Muda para ciano no hover */
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(0, 210,225,0.4);
+}
